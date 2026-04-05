@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.db
+uploads/
+signed_files/
+signature_upload/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
